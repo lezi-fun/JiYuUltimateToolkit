@@ -1,19 +1,15 @@
 # 🛠️ JiYu Ultimate Toolkit (JUT) —— 极域万能工具箱
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Language-C%2B%2B%20%7C%20Python%20%7C%20Java-blue.svg" alt="Languages">
+  <img src="https://img.shields.io/badge/Language-C%2B%20%7C%20Python%20%7C%20Java-blue.svg" alt="Languages">
   <img src="https://img.shields.io/badge/Platform-Windows-lightgrey.svg" alt="Platform">
   <img src="https://img.shields.io/badge/Status-Developing-yellow.svg" alt="Status">
   <img alt="GitHub License" src="https://img.shields.io/github/license/lezi-fun/JiYuUltimateToolkit">
   <img alt="GitHub Downloads (all assets, latest release)" src="https://img.shields.io/github/downloads/lezi-fun/JiYuUltimateToolkit/latest/total">
   <img alt="GitHub repo size" src="https://img.shields.io/github/repo-size/lezi-fun/JiYuUltimateToolkit">
-
-
-
-
 </p>
 
-**JiYu Ultimate Toolkit (JUT)** 是一款专为机房环境设计的极域电子教室（Mythware/JiYu）综合辅助工具。它整合了**生存、隐形、联动、对抗**四大模块。通过 C++ 底层 Hook 技术、Python 协议逆向以及 Java 盟友联动网络，构建一个老师看不见的“影子局域网”。
+**JiYu Ultimate Toolkit (JUT)** 是一款专为机房环境设计的极域综合辅助工具。它整合了**生存、隐形、联动、对抗**四大模块。通过 C++ 底层 Hook、Python 协议逆向以及 Java 盟友联动网络，构建一个老师看不见的“影子局域网”。
 
 ---
 
@@ -26,24 +22,24 @@
 
 ## 🚀 核心功能亮点 (Highlight Features)
 
-- 🖥️ **桌面伪装屏障 (Smart Shield)**：反监视功能升级，老师截屏时看到的将是“你在努力学习”的预设桌面图像，而非黑屏。
-- 🛡️ **极域万能解控**：强制窗口化、驱动级解锁 U 盘/网络，无视全屏锁定 (参考 JiYuTrainer/MythwareToolkit)。
+- 🖥️ **混合交互架构 (Hybrid UI)**：同时支持 **Native 应用窗口**、独特的**四角鼠标快捷组合键**（参考 MythwareKiller 交互逻辑）以及通过本地端口访问的 **HTML5 远程看板**。
+- 🖼️ **桌面伪装屏障 (Smart Shield)**：反监视功能升级，老师截屏时看到的将是“你在努力学习”的预设桌面图像，而非黑屏。
+- 🛡️ **键盘锁防护 (Anti-KBDLock)**：集成专门的守护程序，通过对抗极域的键盘钩子，确保在被锁定时依然能使用快捷键 (参考 MythwareKiller)。
 - 🌐 **盟友网格 (Ally Mesh)**：自动发现局域网战友，实现状态共享、私密加密聊天与代为解锁救援。
 
 ---
 
 ## 📅 开发功能清单 (Checklist)
 
-
 ### 🔹 第一阶段：生存核心 (Survival Core)
-- [ ] **窗口化广播**：拦截全屏 API，将强制全屏转为普通窗口 (参考 JiYuTrainer)
+- [ ] **窗口化广播**：拦截全屏 API，将强制全屏转为普通窗口 (参考 JiYuTrainer/**MythwareKiller**)
 - [ ] **驱动终结者**：一键停止 `TDNetFilter` / `TDFileFilter` 驱动 (参考 MythwareToolkit)
-- [ ] **静默挂起**：通过 `SuspendThread` 挂起极域进程，实现“画面卡死”假象 (自研)
-- [ ] **一键强杀**：强制停止所有极域相关进程
+- [ ] **增强型静默挂起**：整合 `pssuspend` 逻辑，精准挂起极域主进程 (参考 **MythwareKiller**)
+- [ ] **键盘锁防御**：运行子程序对抗极域的键盘锁定逻辑 (参考 **MythwareKiller**)
 
 ### 🔹 第二阶段：隐形与防御 (Stealth & Defense)
 - [ ] **桌面伪装屏障**：反监视功能，老师截屏时显示预设的“正常桌面” (自研改良)
-- [ ] **超级置顶 UI**：控制面板压在黑屏安静/锁定窗口之上 (参考 MythwareToolkit)
+- [ ] **鼠标四角快捷键**：鼠标在屏幕四角按下组合键执行对应的隐藏/解控操作 (参考 **MythwareKiller**)
 - [ ] **一键老板键**：全局热键响应，瞬间切回“普通学生”状态 (自研)
 
 ### 🔹 第三阶段：盟友网格 (Ally Mesh Discovery)
@@ -57,17 +53,20 @@
 - [ ] **同步指令分发**：群体同步操作（如一键集体退出广播）
 
 ### 🔹 第五阶段：超级资源工具箱 (Ultimate Extensions)
-- [ ] **极域密码破解**：自动破译/读取极域卸载与设置密码 (参考 JiYuTrainer/MythwareToolkit)
-- [ ] **P2P 极速传片**：盟友间点对点绕过 U 盘锁定极速互传文件 (自研)
-- [ ] **一键撤退还原**：下课前一键抹除所有工具运行痕迹
+- [ ] **极域密码探测**：自动读取并计算极域解控密码 (参考 JiYuTrainer/MythwareToolkit/**MythwareKiller**)
+- [ ] **P2P 文件高速传**：盟友间点对点绕过 U 盘锁定极速互传文件 (自研)
+- [ ] **下课一键归位**：快速清理所有工具运行痕迹并还原驱动/服务状态
 
 ---
 
 ## 🛠️ 安装说明 (Usage)
 
-1. **下载**: 从本仓库的 **[Releases](https://github.com/lezi-fun/JiYuUltimateToolkit/releases)** 下载 `.exe` 文件。
-2. **运行**: 运行程序后最小化到托盘即可，它会自动尝试接管极域环境。
-3. **协作**: 只要机房内有其他同学也运行了本工具，你的“盟友看板”将自动亮起。
+1. **下载**: 从仓库 **[Releases](https://github.com/lezi-fun/JiYuUltimateToolkit/releases)** 下载 `.exe` 文件。
+2. **三模交互**: 
+    - **Native**: 操作主程序窗口。
+    - **Quick-Shot**: 鼠标移至屏幕四角并按下左右键执行紧急任务。
+    - **Web-Remote**: 手机或本机访问 `http://127.0.0.1:58210`。
+3. **协作**: 运行后，你的“盟友看板”将自动搜索局域网战友。
 
 ---
 
@@ -79,4 +78,4 @@
 
 ## 📄 许可证 (License)
 
-本项目采用 [MIT License](LICENSE) 开源协议。
+本项目采用 [Apache-2.0 license](LICENSE) 开源协议。
